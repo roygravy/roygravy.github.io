@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>RoyGravy landing page</title>
+<meta name="claude:search" content="Landing page that links to a set of projects, starting with slot. x GRAVY, a custom firmware for handhelds. Light grey page with a glass top bar and a Ko-fi button, a large heading and a big dark project card with a looping edge-to-edge recording of the Game Boy shelf.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="common.css">
+</head><body>
+<nav><div><span>RoyGravy</span><a class="kofi" href="https://ko-fi.com/roygravy">Ko-fi</a></div></nav>
+<main class="wrap"><a class="card rise" href="slot-x-gravy/"><div class="screen"><video autoplay loop muted playsinline poster="gb_p.webp" src="gb.mp4" aria-label="The Game Boy shelf of slot. x GRAVY"></video></div>
+<div class="txt"><div class="who"><img class="logo" src="logo.png" alt="slot. x GRAVY"><p>Free custom firmware for 4:3 and 3:2 handhelds. Builds on slot.</p></div><span class="pill">View project</span></div></a></main>
+<footer><div class="wrap"><a class="gh" href="https://github.com/roygravy" aria-label="GitHub"><svg viewBox="0 0 16 16" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></div></footer>
+<style>main.wrap{padding-top:20px}@media(min-width:700px){main.wrap{padding-top:40px}}.gh{display:inline-block;color:#1d1d1f;opacity:.28;transition:opacity .25s;line-height:0;padding:8px;margin:-8px}.gh:hover{opacity:.6}footer .wrap{display:flex;justify-content:center}</style>
+<script>
+if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){document.documentElement.classList.add('js');
+const r=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');r.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.rise').forEach(e=>r.observe(e))}
+</script></body></html>
